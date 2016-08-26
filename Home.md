@@ -12,6 +12,7 @@
 
 ## Value Converters
 * [DebugConverter](DebugConverter) - a value converter which outputs the `Convert` and `ConvertBack` to the debug console.
+
 ## Collections
 * [GroupedObservableCollection](GroupedObservableCollection) - used to hold observable grouped collections for `ListView`.
 * [ObservableDictionary](ObservableDictionary) - a `Dictionary` which supports change notifications for bindings.
