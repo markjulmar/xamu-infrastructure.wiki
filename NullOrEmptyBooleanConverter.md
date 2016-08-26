@@ -11,7 +11,7 @@ This can be used inline with a binding, or if you want to reuse the object, you 
 
 ### Example
 
-```
+```xaml
 <Entry x:Name="nameEntry" Text="{Binding Name, Mode=TwoWay}" />
 <Label TextColor="Red" Text="You must supply a name"
        IsVisible="{Binding Name, 
