@@ -14,7 +14,7 @@ This value converter can also be created _inline_ with the associated binding as
 
 In this XAML example, the Label won't be displayed if the `ListView` has items.
 
-```
+```xaml
 <Page xmlns:cvt="clr-namespace:XamarinUniversity.Converters;assembly=XamU.Infrastructure">
    <Page.Resources>
       <ResourceDictionary>
