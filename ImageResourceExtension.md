@@ -10,6 +10,6 @@ The `ImageResourceExtension` markup extension lets XAML access images stored as 
 
 ### Example
 
-```
+```xaml
   <Image Source="{inf:ImageResource SmallLogo}" ... />
 ```
