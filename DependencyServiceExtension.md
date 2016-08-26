@@ -10,7 +10,8 @@ The `DependencyServiceExtension` is a markup extension that provides access to t
 ### Example
 
 We could register a ViewModel in our `App` constructor:
-```
+
+```csharp
 public class App
 {
     public App()
@@ -23,7 +24,7 @@ public class App
 
 and then find that dependency in XAML and set it to our binding context:
 
-```
+```xaml
 <Page xmlns:inf="clr-namespace:XamarinUniversity.Infrastructure;assembly=XamU.Infrastructure" ...
      BindingContext="{inf:DependencyService {x:Type vm:MainViewModel}}">
 ```
