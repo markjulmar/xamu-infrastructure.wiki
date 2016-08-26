@@ -15,7 +15,7 @@ This is a standard `ICommand` implementation that utilizes delegates similar to 
 
 ### Example
 
-```
+```csharp
 public class MyViewModel : SimpleViewModel
 {
    public IAsyncDelegateCommand DoSomething { get; private set; }
