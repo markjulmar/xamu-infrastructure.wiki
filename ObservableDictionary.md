@@ -1,4 +1,4 @@
-## ObservableDictionary<TKey,TValue>
+## ObservableDictionary&lt;TKey,TValue&gt;
 
 This class provides an observable `IDictionary<TKey, TValue>` which can be data bound with Xamarin.Forms. It acts like a regular `Dictionary` but provides change notifications to any data bound visual. You can provide the backing store through the constructor, or if not supplied, it creates a `Dictionary<TKey,TValue>`.
 
