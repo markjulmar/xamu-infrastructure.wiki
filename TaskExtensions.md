@@ -8,7 +8,7 @@ A set of extension methods for the `Task` type.
 
 ### Examples
 
-```
+```csharp
 Task.Run(() => ...)
    .IgnoreResult(ex =>
       {
