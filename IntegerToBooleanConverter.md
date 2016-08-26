@@ -23,5 +23,8 @@ In this XAML example, the Label won't be displayed if the `ListView` has items.
    <Page.Resources>
 <ListView x:Name="favorites" ... />
 
-<Label Text="No Favorites" IsVisible="{Binding Count, Source={x:Reference favorites}, Converter={StaticResource CountToVisibility}}" />
+<Label Text="No Favorites" 
+       IsVisible="{Binding Count, 
+                      Source={x:Reference favorites}, 
+                      Converter={StaticResource CountToVisibility}}" />
 ```
