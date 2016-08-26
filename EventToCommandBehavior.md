@@ -20,7 +20,7 @@ By default, no parameter is passed to the command (e.g. `null`). However, two ad
 ### Example
 In the following example, the `MyCommand` command would be located on the `BindingContext` of the associated `Label`.
 
-```
+```xaml
 <Page xmlns:inf="clr-namespace:XamarinUniversity.Infrastructure;assembly=XamU.Infrastructure" ...>
 ...
 <Label Text="{Binding Text}" ...>
@@ -33,7 +33,8 @@ In the following example, the `MyCommand` command would be located on the `Bindi
 ```
 
 The converter would look like this:
-```
+
+```csharp
 // Convert SizeChanged event into `Size` object
 class SizeChangedValueConverter : IValueConverter
 {
