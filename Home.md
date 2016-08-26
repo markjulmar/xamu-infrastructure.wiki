@@ -13,6 +13,7 @@
 ## Value Converters
 * [DebugConverter](DebugConverter) - a value converter which outputs the `Convert` and `ConvertBack` to the debug console.
 * [IntegerToBooleanConverter](IntegerToBooleanConverter) - a value converter which converts an integer value into a boolean.
+* [NotBooleanConverter](NotBooleanConverter) - a value converter which flips the value of a boolean.
 
 ## Collections
 * [GroupedObservableCollection](GroupedObservableCollection) - used to hold observable grouped collections for `ListView`.
