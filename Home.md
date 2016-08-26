@@ -1,5 +1,8 @@
 # Table of Contents
 
+## Data Binding
+* [NamedDataTemplateSelector](NamedDataTemplateSelector) - a `DataTemplateSelector` which uses the context type name to locate visual data templates.
+
 ## Behaviors
 * [EventToCommandBehavior](EventToCommandBehavior) - used to handle a .NET event as a Command.
 * [PickerBindBehavior](PickerBindBehavior) - used to data bind a `Picker` to a set of properties in a ViewModel.
