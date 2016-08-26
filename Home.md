@@ -28,5 +28,25 @@
 * [ExceptionExtensions](ExceptionExtensions) - extension methods for processing `Exception` types.
 * [TaskExtensions](TaskExtensions) - extension methods for `Task`.
 
+## Interfaces
+* [IAsyncDelegateCommand](IAsyncDelegateCommand) - an interface to expose `ExecuteAsync`. Derives from `IDelegateCommand`.
+* [IDelegateCommand](IDelegateCommand) - an interface to expose `RaiseCanExecuteChanged`. This derives from `ICommand`.
+* [IDependencyService](IDependencyService) - an abstraction over a typical Service Locator such as Xamarin.Forms `DependencyService`.
+* [IMessageVisualizerService](IMessageVisualizerService) - an abstraction over a "MessageBox" display such as Xamarin.Forms `Page.DisplayAlert`.
+* [INavigationService](INavigationService) - an abstraction for a basic navigation service using string-based keys to represent the pages you can navigate to.
+
 ## Markup Extensions
+* [DependencyServiceExtension](DependencyServiceExtension) - a XAML extension to use `DependencyService.Get<T>` to fill in a property value.
+* [ImageResourceExtension](ImageResourceExtension) - a XAML extension to retrieve an `ImageSource` from embedded resources.
 * [RelativeBindingContext](RelativeBindingContext) - simpler way to capture `BindingContext` from one element to another.
+
+## MVVM classes
+* [AsyncDelegateCommand](AsyncDelegateCommand) - an implementation of `IAsyncDelegateCommand`.
+* [DelegateCommand](DelegateCommand) - an implementation of `IDelegateCommand`. Useful to avoid dependencies in your ViewModels on Xamarin.Forms.
+* [PropertyObserver](PropertyObserver) - a fluid property observer which lets you easily monitor `PropertyChange` notifications on child ViewModels.
+* [SimpleViewModel](SimpleViewModel) - a base ViewModel implementation for MVVM which supports property change notifications.
+
+## Services
+* [DependencyServiceWrapper](DependencyServiceWrapper) - a wrapper around Xamarin.Forms static `DependencyService` class to turn it into a service based on `IDependencyService`.
+* [FormsMessageVisualizerService](FormsMessageVisualizerService) - a wrapper around Xamarin.Forms `Page.DisplayAlert` method to turn it into a service based on `IMessageVisualizerService`.
+* [StackNavigationService](StackNavigationService) - an example service which implements the included `INavigationService` and supports basic stack-based navigation through Xamarin.Forms.
