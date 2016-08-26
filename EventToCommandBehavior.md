@@ -18,9 +18,11 @@ By default, no parameter is passed to the command (e.g. `null`). However, two ad
 `EventArgsConverter` overrides `CommandParameter` - so if the former is set, the latter will not be used.
 
 ### Example
-<Page xmlns:inf="clr-namespace:XamarinUniversity.Infrastructure;assembly=XamU.Infrastructure" ...>
+In the following example, the `MyCommand` command would be located on the `BindingContext` of the associated `Label`.
 
 ```
+<Page xmlns:inf="clr-namespace:XamarinUniversity.Infrastructure;assembly=XamU.Infrastructure" ...>
+...
 <Label Text="{Binding Text}" ...>
    <Label.Behaviors>
       <inf:EventToCommandBehavior
@@ -30,12 +32,15 @@ By default, no parameter is passed to the command (e.g. `null`). However, two ad
 </Label>
 ```
 
+The converter would look like this:
 ```
 // Convert SizeChanged event into `Size` object
 class SizeChangedValueConverter : IValueConverter
 {
     public object Convert (object value, Type targetType, object parameter, CultureInfo culture)
     {
+        // value = sender
+        // parameter = EventArgs
         View v = (View)value;
         return new Size { Height = v.Height, Width = v.Width };
     }
@@ -46,3 +51,19 @@ class SizeChangedValueConverter : IValueConverter
     }
 }
 ```
+
+#### Changing the BindingContext
+By default, the `EventToCommandBehavior` pulls the binding context from it's associated object. However, you might need to change that - you can use the [RelativeBindingContext](RelativeBindingContext) class to do this (and keep it synchronized).
+
+```
+<Page xmlns:inf="clr-namespace:XamarinUniversity.Infrastructure;assembly=XamU.Infrastructure" 
+      x:Name="Root" ...>
+...
+<Label Text="{Binding Text}" ...>
+   <Label.Behaviors>
+      <inf:EventToCommandBehavior BindingContext="{RelativeBindingContext Root}" ... />
+   </Label.Behaviors>
+</Label>
+```
+
+In this example, the binding context would be set to whatever the `Page` binding context is. 
