@@ -1,5 +1,7 @@
 # Table of Contents
 
+This is a list of the reusable classes included in the library. Most are independent and have not required dependencies on each other so you can pick and choose what you utilize in your code. For example you can choose to use the message visualizer service but not the navigation service.
+
 ## Data Binding
 * [NamedDataTemplateSelector](NamedDataTemplateSelector) - a `DataTemplateSelector` which uses the context type name to locate visual data templates.
 
