@@ -25,7 +25,7 @@ public class MyViewModel : SimpleViewModel
       DoSomething = new AsyncDelegateCommand<string>(OnDoSomethingAsync);
    }
 
-   private async Task DoSomethingAsync(string)
+   private async Task DoSomethingAsync(string parameter)
    {
        await SomeAsyncOperationHere ...
    }
