@@ -22,5 +22,8 @@
 * [OptimizedObservableCollection](OptimizedObservableCollection) - an `ObservableCollection` which lets you disable change notifications for a brief period for mass updates.
 * [RefreshingCollection](RefreshingCollection) - an `ObservableCollection` which supports asynchronous refreshing behavior.
 
+## Extension methods
+* [CollectionExtensions](CollectionExtensions) - a set of extension methods for collection/`IEnumerable` types.
+
 ## Markup Extensions
 * [RelativeBindingContext](RelativeBindingContext) - simpler way to capture `BindingContext` from one element to another.
