@@ -13,7 +13,7 @@ The pages are identified using string-based keys and must be registered in the a
 * `PushModalAsync` : Pushes a new page onto the modal stack using the page-based key. Can optionally provide the `BindingContext`.
 * `PopModalAsync` : Pops the first `Page` off the modal stack and displays it.
 
-```
+```csharp
 /// <summary>
 /// Interface to manage navigation in the application.
 /// </summary>
