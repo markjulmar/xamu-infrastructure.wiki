@@ -10,10 +10,10 @@ A set of extension methods for the `Task` type.
 
 ```csharp
 Task.Run(() => ...)
-   <mark>.IgnoreResult(ex =>
+   .IgnoreResult(ex =>
       {
          // Handle exception here.
-      });</mark>
+      });
 
 Task.Run(() => ...).IgnoreResult(); // exceptions ignored.
 ```
