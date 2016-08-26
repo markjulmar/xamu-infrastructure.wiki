@@ -24,6 +24,9 @@
 
 ## Extension methods
 * [CollectionExtensions](CollectionExtensions) - a set of extension methods for collection/`IEnumerable` types.
+* [ElementExtensions](ElementExtensions) - extension methods for Xamarin.Forms `Element` types.
+* [ExceptionExtensions](ExceptionExtensions) - extension methods for processing `Exception` types.
+* [TaskExtensions](TaskExtensions) - extension methods for `Task`.
 
 ## Markup Extensions
 * [RelativeBindingContext](RelativeBindingContext) - simpler way to capture `BindingContext` from one element to another.
