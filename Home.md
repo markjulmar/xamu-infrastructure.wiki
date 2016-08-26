@@ -6,6 +6,7 @@
 
 ## Collections
 [GroupedObservableCollection](GroupedObservableCollection) - used to hold observable grouped collections for `ListView`.
+[ObservableDictionary](ObservableDictionary) - a `Dictionary` which supports change notifications for bindings.
 
 ## Markup Extensions
 [RelativeBindingContext](RelativeBindingContext) - simpler way to capture `BindingContext` from one element to another.
