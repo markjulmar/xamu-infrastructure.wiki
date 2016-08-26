@@ -6,7 +6,7 @@ The `IDependencyService` interface is a simple representation of a Service Locat
 
 * `Get<T>` : returns a `T` object.
 
-```
+```csharp
 /// <summary>
 /// Interface to wrap a ServiceLocator
 /// </summary>
