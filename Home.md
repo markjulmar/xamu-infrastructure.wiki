@@ -1,5 +1,4 @@
-# Table of Contents
-
+# Available Types
 This is a list of the reusable classes included in the library. Most are independent and have not required dependencies on each other so you can pick and choose what you utilize in your code. For example you can choose to use the message visualizer service but not the navigation service.
 
 ## Data Binding
