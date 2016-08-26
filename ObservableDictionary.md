@@ -16,6 +16,11 @@ The corresponding binding context would be:
 ```
 var dictionary = new ObservableDictionary<string, object> { { "Counter", 10 } };
 BindingContext = dictionary;
+```
+
+Then at some point, you could update your dictionary and see the UI changes reflected:
+
+```
 ...
 dictionary["Counter"] = 11; // UI would be updated.
 ...
