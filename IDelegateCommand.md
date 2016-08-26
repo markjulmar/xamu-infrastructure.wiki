@@ -5,7 +5,7 @@ The `IDelegateCommand` interface inherits from `ICommand` and provides access to
 ### Methods
 * `RaiseCanExecuteChanged` : call this to raise the `CanExecuteChanged` event.
 
-```
+```csharp
 /// <summary>
 /// Extension of ICommand which exposes a raise execute handler.
 /// </summary>
