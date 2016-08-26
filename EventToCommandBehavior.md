@@ -7,13 +7,13 @@ It will automatically pull the `BindingContext` from the associated control unle
 ### Parameters
 You must supply two values:
 
-`EventName` : the name of the .NET event to connect to.
-`Command` : the `ICommand` implementation to forward the event to.
+* `EventName` : the name of the .NET event to connect to.
+* `Command` : the `ICommand` implementation to forward the event to.
 
 By default, no parameter is passed to the command (e.g. `null`). However, two additional properties can be set to control this behavior.
 
-`CommandParameter` : a specific bindable property which provides a value to pass as the command parameter.
-`EventArgsConverter` : an `IValueConverter` implementation which is passed the `sender` and `EventArgs` from the event and returns some object to use as the command parameter.
+* `CommandParameter` : a specific bindable property which provides a value to pass as the command parameter.
+* `EventArgsConverter` : an `IValueConverter` implementation which is passed the `sender` and `EventArgs` from the event and returns some object to use as the command parameter.
 
 `EventArgsConverter` overrides `CommandParameter` - so if the former is set, the latter will not be used.
 
