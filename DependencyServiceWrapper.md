@@ -21,7 +21,7 @@ public class MyViewModel
    }
 
    void OnError() {
-      ds.Get<IMessageVisualizer>()
+      ds.Get<IMessageVisualizerService>()
           .Show("Error", "Houston, we have a problem", "OK);
    }
 }
