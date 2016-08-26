@@ -10,7 +10,7 @@ This implements the [IDependencyService](IDependencyService) interface.
 
 To use this wrapper, create an instance and cache it off as a `IDependencyService` in your code. Then use this to resolve dependencies.
 
-```
+```csharp
 public class MyViewModel
 {
    IDependencyService ds;
@@ -29,7 +29,7 @@ public class MyViewModel
 
 .. when you create the view model - pass in this implementation for runtime use.
 
-```
+```csharp
 public class MainPage : ContentPage
 {
    public MainPage()
@@ -41,7 +41,7 @@ public class MainPage : ContentPage
 
 .. but for unit testing, pass in a mock:
 
-```
+```csharp
 class MockDependencyService : IDependencyService
 {
    ...
