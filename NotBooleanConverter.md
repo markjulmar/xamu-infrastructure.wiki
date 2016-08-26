@@ -6,10 +6,10 @@ It can be declared inline with a binding as a markup extension, or in resources 
 
 ### Example
 
-```
-   <Label Text="You see me" x:Name="firstLabel" />
-   <Label Text="Or me." 
-          IsVisible="{Binding IsVisible, 
+```xaml
+<Label Text="You see me" x:Name="firstLabel" />
+<Label Text="Or me." 
+       IsVisible="{Binding IsVisible, 
                Source={x:Reference firstLabel}, 
                Converter={cvt:NotBooleanConverter}}" />
 ```
