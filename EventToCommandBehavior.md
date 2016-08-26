@@ -56,7 +56,7 @@ class SizeChangedValueConverter : IValueConverter
 #### Changing the BindingContext
 By default, the `EventToCommandBehavior` pulls the binding context from it's associated object. However, you might need to change that - you can use the [RelativeBindingContext](RelativeBindingContext) class to do this (and keep it synchronized).
 
-```
+```xaml
 <Page xmlns:inf="clr-namespace:XamarinUniversity.Infrastructure;assembly=XamU.Infrastructure" 
       x:Name="Root" ...>
 ...
