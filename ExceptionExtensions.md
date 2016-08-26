@@ -4,7 +4,7 @@ A set of extension methods for `Exception`.
 
 ### Methods
 
-* `Flatten` : walks the `InnerException` collection and flattens all located exceptions into a single string with CR/LF separators for each `Message`. Can optionally include the stack trace.
+* `Flatten` : walks the `InnerException` collection and flattens all located exceptions into a single string with CR/LF separators for each `Message`. Can optionally include the stack trace (by default this is turned off).
 
 ### Example
 
@@ -19,7 +19,7 @@ try
 }
 catch (Exception ex)
 {
-    var text = ex.Flatten ("Header:", true);
+    var text = ex.Flatten ("Header:", includeStackTrace: true);
     Debug.WriteLine (text);
 }
 ```
