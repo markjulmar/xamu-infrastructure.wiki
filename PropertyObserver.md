@@ -18,7 +18,7 @@ The object supports a _fluent_ syntax where you can chain registrations together
 
 ### Example
 
-```
+```csharp
 public class ParentViewModel : SimpleViewModel
 {
     ChildVM childVM;
