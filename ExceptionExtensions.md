@@ -8,7 +8,7 @@ A set of extension methods for `Exception`.
 
 ### Example
 
-```
+```csharp
 try
 {
     Task t1 = Task.Run (() => { throw new ArgumentException ("t1"); });
