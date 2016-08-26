@@ -18,4 +18,11 @@ var dictionary = new ObservableDictionary<string, object> { { "Counter", 10 } };
 BindingContext = dictionary;
 ...
 dictionary["Counter"] = 11; // UI would be updated.
+...
+// Can also do multiple updates and then send a single notification:
+using (dictionary.BeginMassUpdate()) {
+   dictionary["Counter"] = 15;
+   dictionary.Add("key", "value");
+   dictionary.Remove("oldKey");
+} // update occurs here.
 ```
