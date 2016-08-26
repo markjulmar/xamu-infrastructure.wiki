@@ -17,7 +17,7 @@ To use this service, you must do several things:
 
 Here's an example of registering the service with the built-in `DependencyService`:
 
-```
+```csharp
 public class App
 {
    public App()
@@ -36,7 +36,7 @@ The Application main page must be a `NavigationPage`, or you can use a `MasterDe
 
 You must register each unique page you want to navigate to with the service. This is commonly done in the `App` constructor. The `RegisterPage` method takes the string-based key and a delegate which will be called when a navigation is requested to that key - it must return a `Page` or `null` to cancel the navigation request and do nothing. If a `Page` is returned, then the class will use the Forms `INavigation` interface to navigate to the 
 
-```
+```csharp
 public static class AppPages
 {
    public const string Page1 = "Page1Key-Must-Be-Unique-String";
@@ -64,7 +64,7 @@ public class App
 
 Finally, in your VMs (or anywhere in your app) you can use the `INavigationService` to do the navigation using the registered page keys. You can also pass in an optional `BindingContext` for the page.
 
-```
+```csharp
 public class MyViewModel
 {
    IDependencyService ds;
