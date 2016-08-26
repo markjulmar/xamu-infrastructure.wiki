@@ -2,6 +2,7 @@
 
 ## Behaviors
 [EventToCommandBehavior](EventToCommandBehavior) - used to handle a .NET event as a Command.
+[PickerBindBehavior](PickerBindBehavior) - used to data bind a `Picker` to a set of properties in a ViewModel.
 
 
 ## Markup Extensions
