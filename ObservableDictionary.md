@@ -21,10 +21,12 @@ BindingContext = dictionary;
 Then at some point, you could update your dictionary and see the UI changes reflected:
 
 ```
-...
 dictionary["Counter"] = 11; // UI would be updated.
-...
-// Can also do multiple updates and then send a single notification:
+```
+
+You can also do multiple updates and then send a single notification:
+
+```
 using (dictionary.BeginMassUpdate()) {
    dictionary["Counter"] = 15;
    dictionary.Add("key", "value");
