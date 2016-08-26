@@ -6,7 +6,7 @@ The `IMessageVisualizerService` provides a simple abstraction over displaying an
 
 * `ShowMessage` : display an alert on the UI.
 
-```
+```csharp
 /// <summary>
 /// Interface to display UI "MessageBox" style prompts.
 /// </summary>
