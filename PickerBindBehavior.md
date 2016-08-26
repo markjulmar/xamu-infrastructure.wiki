@@ -10,7 +10,7 @@ The `PickerBindBehavior` behavior allows you to support a data-bound set of item
 
 ### Example
 
-```
+```xaml
 <Picker ...>
    <Picker.Behaviors>
       <inf:PickerBindBehavior Items="{Binding Colors}" 
@@ -21,7 +21,7 @@ The `PickerBindBehavior` behavior allows you to support a data-bound set of item
 
 Here's the ViewModel which is set as the `BindingContext` for the picker:
 
-```
+```csharp
 class MyViewModel : SimpleViewModel
 {
    public IList<Color> Colors { ... }
