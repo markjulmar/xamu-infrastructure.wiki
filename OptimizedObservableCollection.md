@@ -8,7 +8,7 @@ This class provides a derived version of the `ObservableCollection<T>` which all
 
 ### Example
 
-```
+```csharp
 var collection = new OptimizedObservableCollection<string>() { ... };
 
 using (collection.BeginMassUpdate())
