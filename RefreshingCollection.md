@@ -20,7 +20,7 @@ Note that `EndRefresh` is _not_ called if the refresh fails. Therefore you shoul
 
 ### Example
 
-```
+```csharp
 var todoList = new RefreshingCollection<Todo>( todoService.GetItemsAsync )
 {
     // Called when refresh function fails; passed exception
