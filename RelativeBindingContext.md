@@ -11,7 +11,7 @@ This markup extension allows you to locate an element by name and get it's `Bind
 
 In this example, the child `ListView` will use the page's binding context and not the parent `Grid`. If the page context changes dynamically, the `ListView` will be updated at runtime.
 
-```
+```xaml
 <Page x:Name="Root" ...>
    ...
    <Grid BindingContext="...">
