@@ -6,7 +6,7 @@ The `FormsMessageVisualizerService` provides a simple wrapper around the Xamarin
 
 To use this, you must associate this type with the interface. If you are using the `DependencyService`, you can do that in your `App` constructor:
 
-```
+```csharp
 public class App
 {
    public App()
@@ -19,7 +19,7 @@ public class App
 
 Then you can retrieve it in your View Model:
 
-```
+```csharp
 public class MyViewModel
 {
    IDependencyService ds;
