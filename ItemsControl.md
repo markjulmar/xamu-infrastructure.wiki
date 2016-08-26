@@ -11,7 +11,7 @@ The `ItemsControl` control is a simple, bindable template creator which will ins
 
 ### Example
 
-```
+```xaml
 <Page xmlns:xamucontrols="clr-namespace:XamarinUniversity.Controls;assembly=XamU.Infrastructure" ..>
 ...
 <xamucontrols:ItemsControl 
