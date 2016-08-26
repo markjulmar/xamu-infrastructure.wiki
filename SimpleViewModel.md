@@ -12,7 +12,7 @@ The `SimpleViewModel` class provides a simple base class for the Model-View-View
 
 ### Example
 
-```
+```csharp
 public class MyViewModel : SimpleViewModel
 {
    public bool HasText 
