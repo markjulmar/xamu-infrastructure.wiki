@@ -16,7 +16,7 @@ The key must be passed to one of the two constructors and is considered a read-o
 In this code sample, we take a set of un-ordered items, group them by the first letter and then
 turn that into an ObservableCollection. Our final `GroupedPeople` will be of type `ObservableCollection<GroupedObservableCollection<string,Person>>`.
 
-```
+```csharp
 using XamarinUniversity.Infrastructure;
 using using XamarinUniversity.Collections;
 ...
