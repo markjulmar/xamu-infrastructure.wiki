@@ -8,7 +8,7 @@ This value converter can be used to debug bindings by displaying the source and 
 
 This will output: `Convert: Value=blah, TargetType=string, Parameter=, Culture=en-US` to the debug console.
 
-```
+```xaml
 <Label xmlns:cvt="clr-namespace:XamarinUniversity.Converters;assembly=XamU.Infrastructure"
    Text="{Binding SomeText, Converter={cvt:DebugConverter}}" ... />
 ```
